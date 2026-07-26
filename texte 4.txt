@@ -1,0 +1,15 @@
+{
+"name":"TurboDex 2025",
+"short_name":"TurboDex",
+"start_url":"index.html",
+"display":"standalone",
+"background_color":"#111111",
+"theme_color":"#e10600",
+"icons":[
+{
+"src":"icon.png",
+"sizes":"512x512",
+"type":"image/png"
+}
+]
+}

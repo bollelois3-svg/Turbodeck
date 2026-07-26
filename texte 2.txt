@@ -1,0 +1,60 @@
+body {
+    margin:0;
+    font-family:Arial, sans-serif;
+    background:#111;
+    color:white;
+}
+
+header {
+    background:#e10600;
+    padding:20px;
+    text-align:center;
+}
+
+h1 {
+    margin:0;
+}
+
+.stats {
+    background:#222;
+    margin:15px;
+    padding:20px;
+    border-radius:15px;
+    text-align:center;
+}
+
+#progress {
+    font-size:40px;
+    font-weight:bold;
+}
+
+input {
+    width:90%;
+    margin:15px;
+    padding:15px;
+    border-radius:10px;
+    border:none;
+    font-size:16px;
+}
+
+.card {
+    background:#222;
+    margin:10px;
+    padding:15px;
+    border-radius:15px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.card button {
+    background:#e10600;
+    color:white;
+    border:none;
+    padding:10px;
+    border-radius:10px;
+}
+
+.done {
+    border:2px solid #00ff66;
+}

@@ -1,0 +1,100 @@
+const cards = [
+
+{number:"001", name:"Carte exemple - Pilote F1", owned:false},
+{number:"002", name:"Carte exemple - Équipe F1", owned:false},
+{number:"003", name:"Carte exemple - Action", owned:false}
+
+];
+
+
+let saved = JSON.parse(localStorage.getItem("turbodex")) || cards;
+
+
+const container = document.getElementById("cards");
+const search = document.getElementById("search");
+
+
+function display(list){
+
+container.innerHTML="";
+
+list.forEach((card,index)=>{
+
+let div=document.createElement("div");
+
+div.className="card " + (card.owned ? "done":"");
+
+
+div.innerHTML=`
+
+<div>
+<b>${card.number}</b><br>
+${card.name}
+</div>
+
+<button onclick="toggle(${index})">
+${card.owned ? "✅" : "➕"}
+</button>
+
+`;
+
+container.appendChild(div);
+
+});
+
+
+updateStats();
+
+}
+
+
+
+function toggle(i){
+
+saved[i].owned=!saved[i].owned;
+
+localStorage.setItem(
+"turbodex",
+JSON.stringify(saved)
+);
+
+display(saved);
+
+}
+
+
+
+function updateStats(){
+
+let total=saved.length;
+
+let owned=saved.filter(c=>c.owned).length;
+
+let percent=total ? Math.round((owned/total)*100):0;
+
+document.getElementById("progress").innerHTML=
+percent+"%";
+
+document.getElementById("count").innerHTML=
+owned+" / "+total+" cartes";
+
+}
+
+
+
+search.addEventListener("input",()=>{
+
+let value=search.value.toLowerCase();
+
+let filtered=saved.filter(c=>
+c.name.toLowerCase().includes(value)
+||
+c.number.includes(value)
+);
+
+display(filtered);
+
+});
+
+
+display(saved);

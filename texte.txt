@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TurboDex 2025</title>
+
+<link rel="manifest" href="manifest.json">
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<header>
+<h1>🏎️ TurboDex 2025</h1>
+<p>Ma collection Topps Turbo Attax</p>
+</header>
+
+<section class="stats">
+<h2>Progression</h2>
+<div id="progress">0%</div
